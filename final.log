@@ -1,0 +1,56 @@
+Seeding data...
+7:20:49 AM [express] serving on port 5000
+7:20:55 AM [express] GET /api/auth/user 401 in 4ms :: {"message":"Unauthorized"}
+7:21:40 AM [express] GET /api/auth/user 401 in 2ms :: {"message":"Unauthorized"}
+7:21:49 AM [express] GET /api/auth/user 401 in 2ms :: {"message":"Unauthorized"}
+7:22:01 AM [express] POST /api/auth/dev-login 200 in 9ms :: {"user":{"claims":{"sub":"vishal@student.edu","email":"vishal@student.edu","first_name":"vishal","last_name":"","profile_image_url":"https://ui-avatars.com/api/?name=vishal&background=random"},"expires_at":1769824321},"role":"student"}
+7:22:01 AM [express] GET /api/auth/user 200 in 3ms :: {"id":"vishal@student.edu","email":"vishal@student.edu","firstName":"vishal","lastName":"","profileImageUrl":"https://ui-avatars.com/api/?name=vishal&background=random","role":"student","createdAt":"2026-01-24T01:52:01.125Z","updatedAt":"2026-01-24T01:52:01.125Z"}
+7:22:01 AM [express] GET /api/events 200 in 3ms :: []
+[2m7:28:33 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/auth-page.tsx, /src/index.css[22m
+7:28:34 AM [express] GET /api/auth/user 401 in 5ms :: {"message":"Unauthorized"}
+7:29:19 AM [express] GET /api/auth/user 304 in 2ms :: {"id":"vishal@student.edu","email":"vishal@student.edu","firstName":"vishal","lastName":"","profileImageUrl":"https://ui-avatars.com/api/?name=vishal&background=random","role":"student","createdAt":"2026-01-24T01:52:01.125Z","updatedAt":"2026-01-24T01:52:01.125Z"}
+7:29:29 AM [express] GET /api/events 304 in 2ms :: []
+7:29:37 AM [express] GET /api/logout 200 in 12ms
+[2m7:30:05 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m7:30:15 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+7:30:15 AM [express] GET /api/auth/user 304 in 1ms :: {"id":"vishal@student.edu","email":"vishal@student.edu","firstName":"vishal","lastName":"","profileImageUrl":"https://ui-avatars.com/api/?name=vishal&background=random","role":"student","createdAt":"2026-01-24T01:52:01.125Z","updatedAt":"2026-01-24T01:52:01.125Z"}
+[2m7:30:23 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+7:31:15 AM [express] GET /api/auth/user 304 in 1ms :: {"id":"vishal@student.edu","email":"vishal@student.edu","firstName":"vishal","lastName":"","profileImageUrl":"https://ui-avatars.com/api/?name=vishal&background=random","role":"student","createdAt":"2026-01-24T01:52:01.125Z","updatedAt":"2026-01-24T01:52:01.125Z"}
+7:31:15 AM [express] GET /api/auth/user 304 in 1ms :: {"id":"vishal@student.edu","email":"vishal@student.edu","firstName":"vishal","lastName":"","profileImageUrl":"https://ui-avatars.com/api/?name=vishal&background=random","role":"student","createdAt":"2026-01-24T01:52:01.125Z","updatedAt":"2026-01-24T01:52:01.125Z"}
+7:31:17 AM [express] GET /api/events 304 in 1ms :: []
+AI Error: BadRequestError: 400 status code (no body)
+    at APIError.generate (C:\Users\LENOVO\Downloads\Classroom-AI\Classroom-AI\node_modules\openai\src\core\error.ts:72:14)
+    at OpenAI.makeStatusError (C:\Users\LENOVO\Downloads\Classroom-AI\Classroom-AI\node_modules\openai\src\client.ts:478:28)
+    at OpenAI.makeRequest (C:\Users\LENOVO\Downloads\Classroom-AI\Classroom-AI\node_modules\openai\src\client.ts:728:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async <anonymous> (C:\Users\LENOVO\Downloads\Classroom-AI\Classroom-AI\server\routes.ts:183:26) {
+  status: 400,
+  headers: Headers {
+    vary: 'Origin, X-Origin, Referer',
+    'content-type': 'application/json; charset=UTF-8',
+    'content-encoding': 'gzip',
+    date: 'Sat, 24 Jan 2026 02:01:28 GMT',
+    server: 'scaffolding on HTTPServer2',
+    'x-xss-protection': '0',
+    'x-frame-options': 'SAMEORIGIN',
+    'x-content-type-options': 'nosniff',
+    'server-timing': 'gfet4t7; dur=212',
+    'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+    'transfer-encoding': 'chunked'
+  },
+  requestID: null,
+  error: undefined,
+  code: undefined,
+  param: undefined,
+  type: undefined
+}
+7:31:29 AM [express] POST /api/ai/parse-event 500 in 602ms :: {"message":"AI processing failed"}
+7:31:41 AM [express] POST /api/ai/parse-topic 200 in 7ms
+7:32:44 AM [express] POST /api/auth/dev-login 200 in 2ms :: {"user":{"claims":{"sub":"student@college.edu","email":"student@college.edu","first_name":"student","last_name":"","profile_image_url":"https://ui-avatars.com/api/?name=student&background=random"},"expires_at":1769824964},"role":"faculty"}
+7:32:45 AM [express] GET /api/auth/user 200 in 2ms :: {"id":"student@college.edu","email":"student@college.edu","firstName":"student","lastName":"","profileImageUrl":"https://ui-avatars.com/api/?name=student&background=random","role":"faculty","createdAt":"2026-01-24T02:02:44.885Z","updatedAt":"2026-01-24T02:02:44.885Z"}
+7:32:45 AM [express] GET /api/events 304 in 2ms :: []
+7:33:02 AM [express] GET /api/subjects 200 in 1ms :: []
+7:34:07 AM [express] GET /api/logout 200 in 11ms
+7:34:09 AM [express] GET /api/logout 200 in 7ms
+[2m7:34:35 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/create-session.tsx, /src/index.css[22m
+Terminate batch job (Y/N)? 
